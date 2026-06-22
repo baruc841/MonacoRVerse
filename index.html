@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MonacoRVerse - RetroVerse</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- OBJETOS RETRO FLOTANTES -->
+
+<img class="objeto obj1"
+src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400"
+alt="camara">
+
+<img class="objeto obj2"
+src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=400"
+alt="telefono">
+
+<img class="objeto obj3"
+src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400"
+alt="reloj">
+
+<img class="objeto obj4"
+src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400"
+alt="cuadro">
+
+<!-- LOGIN -->
+
+<div class="login-container" id="login">
+
+<div class="login-box">
+
+    <h1 class="logo">MonacoRVerse</h1>
+
+    <p class="subtitle">
+        Vintage • Coleccionables • Tecnología Retro
+    </p>
+
+    <input type="text" id="loginUser" placeholder="Email o Teléfono">
+    <input type="password" id="loginPass" placeholder="Contraseña">
+
+    <button class="btn-login" onclick="login()">
+        Iniciar Sesión
+    </button>
+
+    <button class="btn-register" onclick="abrirRegistro()">
+        Crear Cuenta
+    </button>
+
+</div>
+
+</div>
+<!-- MODAL REGISTRO -->
+<div id="registroModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="cerrar" onclick="cerrarRegistro()">&times;</span>
+
+        <h2>Gracias Por Unirte a MonacoRVerse</h2>
+
+        <form id="registroForm">
+
+            <label>Nombre y Apellido</label>
+            <input type="text" id="nombre" required>
+
+            <label>Dirección</label>
+            <input type="text" id="direccion" required>
+
+            <label>Edad</label>
+            <input type="number" id="edad" required>
+
+            <label>Teléfono</label>
+            <input type="text" id="telefono" required>
+
+            <label>Email</label>
+            <input type="text" id="usuario" required>
+
+            <label>Contraseña</label>
+            <input type="password" id="password" required>
+
+            <button type="submit" class="btn-crear">
+                Crear Cuenta
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- TIENDA -->
+
+<div class="store" id="tienda">
+
+<header>
+    <h1>MonacoRVerse</h1>
+
+    <button class="btn-logout" onclick="cerrarSesion()">
+        Cerrar sesión
+    </button>
+    
+</header>
+
+<section class="hero">
+
+    <h2>RetroVerse</h2>
+
+    <p>
+        Explora reliquias tecnológicas,
+        objetos vintage y coleccionables únicos.
+    </p>
+
+</section>
+
+<section class="products">
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?w=600">
+
+        <div class="card-content">
+
+            <h3>Walkman Sony Vintage</h3>
+
+            <p class="price">$120</p>
+
+            <button class="buy">Comprar</button>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600">
+
+        <div class="card-content">
+
+            <h3>Máquina de Escribir</h3>
+
+            <p class="price">$180</p>
+
+            <button class="buy">Comprar</button>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=600">
+
+        <div class="card-content">
+
+            <h3>Cámara Analógica</h3>
+
+            <p class="price">$145</p>
+
+            <button class="buy">Comprar</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 MonacoRVerse - RetroVerse Collection
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
